@@ -13,15 +13,15 @@ else:
     LAST_NUMBER_POCKET_RANGE_4 = 36
 
     if 0 <= num <=36:
-        print("\nВам Выпал:")
+        print("\nВам Выпал:", end=' ')
 
         if num == POCKET_ZERO:
             print("Выпал зеленый карман")
 
-        elif ((POCKET_ZERO <= num <= LAST_NUMBER_POCKET_RANGE_1
-               or LAST_NUMBER_POCKET_RANGE_2  < num <= LAST_NUMBER_POCKET_RANGE_3 and num % 2 == 0)
-               or (LAST_NUMBER_POCKET_RANGE_1 < num < LAST_NUMBER_POCKET_RANGE_3
-               or LAST_NUMBER_POCKET_RANGE_3 < num <= LAST_NUMBER_POCKET_RANGE_4 and num % 2 == 1)):
+        elif (((POCKET_ZERO <= num <= LAST_NUMBER_POCKET_RANGE_1
+                or LAST_NUMBER_POCKET_RANGE_2  < num <= LAST_NUMBER_POCKET_RANGE_3) and num % 2 == 0)
+               or ((LAST_NUMBER_POCKET_RANGE_1 < num < LAST_NUMBER_POCKET_RANGE_3
+               or LAST_NUMBER_POCKET_RANGE_3 < num <= LAST_NUMBER_POCKET_RANGE_4) and num % 2 == 1)):
             print("Выпал черный карман")
 
         else:
